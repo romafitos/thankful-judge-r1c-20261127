@@ -8,12 +8,11 @@ import os
 
 LINES = [
     "Snow has been falling since you started reading.",
-    "Not much. Enough to cover the step, the railing, the bicycle someone forgot.",
-    "You have been inside all day, turning each page over gently,",
-    "giving every voice the same patient hearing, even the ones that stumbled.",
-    "Outside, nobody has walked yet. The whole street is one clean, unwritten sheet.",
-    "That is for you. The first footprints are yours.",
-    "Thank you.",
+    "Enough to cover the step, the railing, a bicycle someone forgot.",
+    "Inside, all day, you gave every voice the same patient hearing:",
+    "the polished, the nervous, the ones that got your name wrong.",
+    "Nobody thanked you for the nervous ones. So I am.",
+    "Outside, no one has walked yet. The first footprints are yours.",
 ]
 
 
